@@ -1,0 +1,25 @@
+matter_no,client_name,responsible_attorney,matter_type,status,opened_date
+2026-001,D. Park,P. Osei,Employment,Open,2026-02-06
+M-2026-0002,Northwind Logistics,K. Sullivan,Contract dispute,Open,2026-03-12
+2026-003,Northwind Logistics Inc,T. Nguyen,Family,Open,8/27/2026
+2026-004,GREENFIELD PROPERTIES,P. Osei,Immigration,Open,2/17/2026
+M-2026-0005,Greenfield Props,R. Delgado,Real estate,Open,"Nov 9, 2026"
+2026/6,"HADDAD, AMARA",P. Osei,Immigration,Open,"Feb 3, 2026"
+2026/7,R. Okafor,K. Sullivan,Employment,Open,"Jul 21, 2026"
+2026/8,Bob Okafor,T. Nguyen,Immigration,On Hold,"Oct 8, 2026"
+2026/9,Jose Alvarez,K. Sullivan,Contract dispute,On Hold,2026-02-09
+M-2026-0010,"CHEN, MARIA",T. Nguyen,Real estate,On Hold,2026-07-20
+2026-011,"PARK, DAVID",K. Sullivan,Employment,Open,"Mar 12, 2026"
+2026/12,"LINDQVIST, SARAH",P. Osei,Family,On Hold,"Jul 13, 2026"
+M-2026-0013,Northwind Logistics,T. Nguyen,Estate planning,Open,2026-06-27
+2026-014,"CHEN, MARIA",K. Sullivan,Employment,Closed,2026-05-09
+2026-015,"PARK, DAVID",R. Delgado,Employment,On Hold,"Aug 12, 2026"
+2026-016,S. Lindqvist,R. Delgado,Family,Closed,2026-03-05
+2026-017,A. Haddad,K. Sullivan,Immigration,Open,"Sep 17, 2026"
+2026/18,A. Haddad,T. Nguyen,Employment,Open,2026-08-22
+M-2026-0019,"HADDAD, AMARA",R. Delgado,Real estate,Open,4/20/2026
+2026/20,J. Alvarez,P. Osei,Estate planning,On Hold,11/5/2026
+M-2026-0021,S. Lindqvist,T. Nguyen,Immigration,Open,8/25/2026
+2026-022,D. Park,T. Nguyen,Employment,Closed,2026-05-24
+M-2026-0023,Amara Haddad,K. Sullivan,Employment,Open,2026-07-12
+2026/24,S. Lindqvist,P. Osei,Immigration,On Hold,2026-11-16

@@ -1,0 +1,53 @@
+# ME-knot
+
+Concept build on synthetic data. Not a client engagement.
+
+ME-knot untangles messy law-firm records into data an agent can trust.
+Most small firms do not have a data problem they can point to: clients in
+one system, deadlines in a spreadsheet, invoices somewhere else, payments
+in a fourth place. The numbers disagree, and nobody can say which one is
+right. Putting an AI agent on top of that does not fix it. It just guesses
+faster. This build shows the other order: fix the data first, then let
+the agent work.
+
+By Kyree Sullivan. Part of the Mellowego pattern: clean data paths, a
+source of truth per job, meaning an agent can use, and human-checked
+gates where anything that sends, charges, or changes a record stops for a
+person first.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    A[Practice management] --> E[Local data lake]
+    B[Deadline spreadsheet] --> E
+    C[Billing] --> E
+    D[Payments] --> E
+    E --> F[Clean rules]
+    F --> G[Source of truth per job]
+    G --> H[Ontology layer]
+    H --> I[Agent-readable views]
+    I --> J[Human-check gate]
+```
+
+Phase 1 (this commit): repository layout and the deterministic synthetic
+generator seeding messy records across the four source systems. Later
+phases land the lake, clean rules, source-of-truth resolution, ontology,
+agent views, and the human gate.
+
+## Run it
+
+```bash
+uv sync
+uv run python -m me_knot.generate_data
+uv run pytest
+```
+
+## Data note
+
+Synthetic only, generated in-repo with a fixed seed. All names, matters,
+and amounts are invented. See `data/README.md` for the deliberate mess.
+
+## License
+
+MIT. See `LICENSE`.
