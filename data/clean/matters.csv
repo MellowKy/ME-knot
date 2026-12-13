@@ -1,0 +1,25 @@
+matter_no,client,responsible_attorney,matter_type,status,opened_date,source
+2026-001,David Park,P. Osei,Employment,Open,2026-02-06,practice_management
+2026-002,Northwind Logistics Inc,K. Sullivan,Contract dispute,Open,2026-03-12,practice_management
+2026-003,Northwind Logistics Inc,T. Nguyen,Family,Open,2026-08-27,practice_management
+2026-004,Greenfield Properties LLC,P. Osei,Immigration,Open,2026-02-17,practice_management
+2026-005,Greenfield Properties LLC,R. Delgado,Real estate,Open,2026-11-09,practice_management
+2026-006,Amara Haddad,P. Osei,Immigration,Open,2026-02-03,practice_management
+2026-007,Robert Okafor,K. Sullivan,Employment,Open,2026-07-21,practice_management
+2026-008,Robert Okafor,T. Nguyen,Immigration,On Hold,2026-10-08,practice_management
+2026-009,Jose Alvarez,K. Sullivan,Contract dispute,On Hold,2026-02-09,practice_management
+2026-010,Maria Chen,T. Nguyen,Real estate,On Hold,2026-07-20,practice_management
+2026-011,David Park,K. Sullivan,Employment,Open,2026-03-12,practice_management
+2026-012,Sarah Lindqvist,P. Osei,Family,On Hold,2026-07-13,practice_management
+2026-013,Northwind Logistics Inc,T. Nguyen,Estate planning,Open,2026-06-27,practice_management
+2026-014,Maria Chen,K. Sullivan,Employment,Closed,2026-05-09,practice_management
+2026-015,David Park,R. Delgado,Employment,On Hold,2026-08-12,practice_management
+2026-016,Sarah Lindqvist,R. Delgado,Family,Closed,2026-03-05,practice_management
+2026-017,Amara Haddad,K. Sullivan,Immigration,Open,2026-09-17,practice_management
+2026-018,Amara Haddad,T. Nguyen,Employment,Open,2026-08-22,practice_management
+2026-019,Amara Haddad,R. Delgado,Real estate,Open,2026-04-20,practice_management
+2026-020,Jose Alvarez,P. Osei,Estate planning,On Hold,2026-11-05,practice_management
+2026-021,Sarah Lindqvist,T. Nguyen,Immigration,Open,2026-08-25,practice_management
+2026-022,David Park,T. Nguyen,Employment,Closed,2026-05-24,practice_management
+2026-023,Amara Haddad,K. Sullivan,Employment,Open,2026-07-12,practice_management
+2026-024,Sarah Lindqvist,P. Osei,Immigration,On Hold,2026-11-16,practice_management

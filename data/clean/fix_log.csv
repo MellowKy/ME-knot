@@ -1,0 +1,236 @@
+source,field,rule,before,after
+practice_management,client_name,client_alias,D. Park,David Park
+practice_management,matter_no,matter_number_format,M-2026-0002,2026-002
+practice_management,client_name,client_alias,Northwind Logistics,Northwind Logistics Inc
+practice_management,opened_date,date_format,8/27/2026,2026-08-27
+practice_management,client_name,client_alias,GREENFIELD PROPERTIES,Greenfield Properties LLC
+practice_management,opened_date,date_format,2/17/2026,2026-02-17
+practice_management,matter_no,matter_number_format,M-2026-0005,2026-005
+practice_management,client_name,client_alias,Greenfield Props,Greenfield Properties LLC
+practice_management,opened_date,date_format,"Nov 9, 2026",2026-11-09
+practice_management,matter_no,matter_number_format,2026/6,2026-006
+practice_management,client_name,client_alias,"HADDAD, AMARA",Amara Haddad
+practice_management,opened_date,date_format,"Feb 3, 2026",2026-02-03
+practice_management,matter_no,matter_number_format,2026/7,2026-007
+practice_management,client_name,client_alias,R. Okafor,Robert Okafor
+practice_management,opened_date,date_format,"Jul 21, 2026",2026-07-21
+practice_management,matter_no,matter_number_format,2026/8,2026-008
+practice_management,client_name,client_alias,Bob Okafor,Robert Okafor
+practice_management,opened_date,date_format,"Oct 8, 2026",2026-10-08
+practice_management,matter_no,matter_number_format,2026/9,2026-009
+practice_management,matter_no,matter_number_format,M-2026-0010,2026-010
+practice_management,client_name,client_alias,"CHEN, MARIA",Maria Chen
+practice_management,client_name,client_alias,"PARK, DAVID",David Park
+practice_management,opened_date,date_format,"Mar 12, 2026",2026-03-12
+practice_management,matter_no,matter_number_format,2026/12,2026-012
+practice_management,client_name,client_alias,"LINDQVIST, SARAH",Sarah Lindqvist
+practice_management,opened_date,date_format,"Jul 13, 2026",2026-07-13
+practice_management,matter_no,matter_number_format,M-2026-0013,2026-013
+practice_management,client_name,client_alias,Northwind Logistics,Northwind Logistics Inc
+practice_management,client_name,client_alias,"CHEN, MARIA",Maria Chen
+practice_management,client_name,client_alias,"PARK, DAVID",David Park
+practice_management,opened_date,date_format,"Aug 12, 2026",2026-08-12
+practice_management,client_name,client_alias,S. Lindqvist,Sarah Lindqvist
+practice_management,client_name,client_alias,A. Haddad,Amara Haddad
+practice_management,opened_date,date_format,"Sep 17, 2026",2026-09-17
+practice_management,matter_no,matter_number_format,2026/18,2026-018
+practice_management,client_name,client_alias,A. Haddad,Amara Haddad
+practice_management,matter_no,matter_number_format,M-2026-0019,2026-019
+practice_management,client_name,client_alias,"HADDAD, AMARA",Amara Haddad
+practice_management,opened_date,date_format,4/20/2026,2026-04-20
+practice_management,matter_no,matter_number_format,2026/20,2026-020
+practice_management,client_name,client_alias,J. Alvarez,Jose Alvarez
+practice_management,opened_date,date_format,11/5/2026,2026-11-05
+practice_management,matter_no,matter_number_format,M-2026-0021,2026-021
+practice_management,client_name,client_alias,S. Lindqvist,Sarah Lindqvist
+practice_management,opened_date,date_format,8/25/2026,2026-08-25
+practice_management,client_name,client_alias,D. Park,David Park
+practice_management,matter_no,matter_number_format,M-2026-0023,2026-023
+practice_management,matter_no,matter_number_format,2026/24,2026-024
+practice_management,client_name,client_alias,S. Lindqvist,Sarah Lindqvist
+deadline_tracker,matter,matter_number_format,M-2026-0001,2026-001
+deadline_tracker,status,status_vocabulary,OPEN,Open
+deadline_tracker,matter,matter_number_format,2026/2,2026-002
+deadline_tracker,status,status_vocabulary,in progress,Open
+deadline_tracker,client,client_alias,Northwind Logistics,Northwind Logistics Inc
+deadline_tracker,next_deadline,date_format,5/7/2027,2027-05-07
+deadline_tracker,matter,matter_number_format,2026/3,2026-003
+deadline_tracker,status,status_vocabulary,,Unknown
+deadline_tracker,client,client_alias,Northwind Logistics,Northwind Logistics Inc
+deadline_tracker,status,status_vocabulary,in progress,Open
+deadline_tracker,client,client_alias,GREENFIELD PROPERTIES,Greenfield Properties LLC
+deadline_tracker,next_deadline,date_format,2/26/2027,2027-02-26
+deadline_tracker,matter,matter_number_format,2026/5,2026-005
+deadline_tracker,status,status_vocabulary,closed,Closed
+deadline_tracker,client,client_alias,Greenfield Props,Greenfield Properties LLC
+deadline_tracker,next_deadline,date_format,3/3/2027,2027-03-03
+deadline_tracker,matter,matter_number_format,2026/6,2026-006
+deadline_tracker,status,status_vocabulary,closed,Closed
+deadline_tracker,next_deadline,date_format,4/19/2027,2027-04-19
+deadline_tracker,status,status_vocabulary,,Unknown
+deadline_tracker,client,client_alias,R. Okafor,Robert Okafor
+deadline_tracker,matter,matter_number_format,M-2026-0008,2026-008
+deadline_tracker,status,status_vocabulary,closed,Closed
+deadline_tracker,client,client_alias,R. Okafor,Robert Okafor
+deadline_tracker,next_deadline,date_format,"May 19, 2027",2027-05-19
+deadline_tracker,matter,matter_number_format,2026/9,2026-009
+deadline_tracker,status,status_vocabulary,OPEN,Open
+deadline_tracker,client,client_alias,"ALVAREZ, JOSE",Jose Alvarez
+deadline_tracker,next_deadline,date_format,2/16/2027,2027-02-16
+deadline_tracker,status,status_vocabulary,hold,On Hold
+deadline_tracker,client,client_alias,M. Chen,Maria Chen
+deadline_tracker,matter,matter_number_format,M-2026-0011,2026-011
+deadline_tracker,status,status_vocabulary,,Unknown
+deadline_tracker,client,client_alias,D. Park,David Park
+deadline_tracker,next_deadline,date_format,1/14/2027,2027-01-14
+deadline_tracker,matter,matter_number_format,2026/12,2026-012
+deadline_tracker,status,status_vocabulary,closed,Closed
+deadline_tracker,client,client_alias,S. Lindqvist,Sarah Lindqvist
+deadline_tracker,next_deadline,date_format,5/13/2027,2027-05-13
+deadline_tracker,status,status_vocabulary,open,Open
+deadline_tracker,client,client_alias,NORTHWIND LOGISTICS INC.,Northwind Logistics Inc
+deadline_tracker,matter,matter_number_format,2026/14,2026-014
+deadline_tracker,status,status_vocabulary,closed,Closed
+deadline_tracker,next_deadline,date_format,1/15/2027,2027-01-15
+deadline_tracker,matter,matter_number_format,2026/15,2026-015
+deadline_tracker,status,status_vocabulary,,Unknown
+deadline_tracker,client,client_alias,"PARK, DAVID",David Park
+deadline_tracker,next_deadline,date_format,5/24/2027,2027-05-24
+deadline_tracker,status,status_vocabulary,in progress,Open
+deadline_tracker,client,client_alias,S. Lindqvist,Sarah Lindqvist
+deadline_tracker,status,status_vocabulary,OPEN,Open
+deadline_tracker,client,client_alias,A. Haddad,Amara Haddad
+deadline_tracker,matter,matter_number_format,2026/18,2026-018
+deadline_tracker,status,status_vocabulary,in progress,Open
+deadline_tracker,client,client_alias,A. Haddad,Amara Haddad
+deadline_tracker,matter,matter_number_format,M-2026-0019,2026-019
+deadline_tracker,status,status_vocabulary,,Unknown
+deadline_tracker,client,client_alias,A. Haddad,Amara Haddad
+deadline_tracker,next_deadline,date_format,3/9/2027,2027-03-09
+deadline_tracker,matter,matter_number_format,2026/20,2026-020
+deadline_tracker,status,status_vocabulary,closed,Closed
+deadline_tracker,matter,matter_number_format,M-2026-0021,2026-021
+deadline_tracker,status,status_vocabulary,OPEN,Open
+deadline_tracker,client,client_alias,S. Lindqvist,Sarah Lindqvist
+deadline_tracker,next_deadline,date_format,"Jan 22, 2027",2027-01-22
+deadline_tracker,matter,matter_number_format,M-2026-0022,2026-022
+deadline_tracker,status,status_vocabulary,hold,On Hold
+deadline_tracker,matter,matter_number_format,2026/23,2026-023
+deadline_tracker,status,status_vocabulary,open,Open
+deadline_tracker,client,client_alias,"HADDAD, AMARA",Amara Haddad
+deadline_tracker,next_deadline,date_format,"Jan 21, 2027",2027-01-21
+deadline_tracker,matter,matter_number_format,M-2026-0024,2026-024
+deadline_tracker,status,status_vocabulary,OPEN,Open
+deadline_tracker,client,client_alias,S. Lindqvist,Sarah Lindqvist
+payments,client_name,client_alias,NORTHWIND LOGISTICS INC.,Northwind Logistics Inc
+payments,amount,amount_format,"USD 8,103",8103.00
+payments,client_name,client_alias,NORTHWIND LOGISTICS INC.,Northwind Logistics Inc
+payments,amount,amount_format,USD 687,687.00
+payments,amount,amount_format,"USD 3,303",3303.00
+payments,received_date,date_format,4/5/2026,2026-04-05
+payments,received_date,date_format,"Nov 20, 2026",2026-11-20
+payments,client_name,client_alias,"LINDQVIST, SARAH",Sarah Lindqvist
+payments,amount,amount_format,"$1,986.66",1986.66
+payments,received_date,date_format,11/5/2026,2026-11-05
+payments,client_name,client_alias,A. Haddad,Amara Haddad
+payments,amount,amount_format,"$11,712.51",11712.51
+payments,received_date,date_format,"Oct 20, 2026",2026-10-20
+payments,client_name,client_alias,"HADDAD, AMARA",Amara Haddad
+payments,amount,amount_format,"$10,905.17",10905.17
+payments,received_date,date_format,1/26/2026,2026-01-26
+payments,client_name,client_alias,"HADDAD, AMARA",Amara Haddad
+payments,received_date,date_format,"Oct 22, 2026",2026-10-22
+payments,client_name,client_alias,"HADDAD, AMARA",Amara Haddad
+payments,client_name,client_alias,S. Lindqvist,Sarah Lindqvist
+payments,amount,amount_format,"USD 1,274",1274.00
+payments,received_date,date_format,"May 8, 2026",2026-05-08
+billing,client_name,client_alias,D. Park,David Park
+billing,amount,amount_format,"$4,193.86",4193.86
+billing,issued_date,date_format,"Jul 3, 2026",2026-07-03
+billing,matter_no,matter_number_format,2026/1,2026-001
+billing,client_name,client_alias,D. Park,David Park
+billing,amount,amount_format,"$3,649.29",3649.29
+billing,issued_date,date_format,4/11/2026,2026-04-11
+billing,matter_no,matter_number_format,2026/2,2026-002
+billing,issued_date,date_format,11/24/2026,2026-11-24
+billing,client_name,client_alias,NORTHWIND LOGISTICS INC.,Northwind Logistics Inc
+billing,amount,amount_format,"$2,270.22",2270.22
+billing,issued_date,date_format,"Jul 20, 2026",2026-07-20
+billing,client_name,client_alias,Northwind Logistics,Northwind Logistics Inc
+billing,amount,amount_format,"USD 8,103",8103.00
+billing,matter_no,matter_number_format,2026/3,2026-003
+billing,amount,amount_format,USD 687,687.00
+billing,issued_date,date_format,5/19/2026,2026-05-19
+billing,client_name,client_alias,NORTHWIND LOGISTICS INC.,Northwind Logistics Inc
+billing,amount,amount_format,"$3,482.23",3482.23
+billing,issued_date,date_format,1/25/2026,2026-01-25
+billing,amount,amount_format,"$3,302.98",3302.98
+billing,matter_no,matter_number_format,M-2026-0004,2026-004
+billing,client_name,client_alias,Greenfield Props,Greenfield Properties LLC
+billing,amount,amount_format,"$9,341.32",9341.32
+billing,issued_date,date_format,"Jul 9, 2026",2026-07-09
+billing,client_name,client_alias,GREENFIELD PROPERTIES,Greenfield Properties LLC
+billing,matter_no,matter_number_format,2026/6,2026-006
+billing,client_name,client_alias,A. Haddad,Amara Haddad
+billing,issued_date,date_format,"Oct 21, 2026",2026-10-21
+billing,matter_no,matter_number_format,M-2026-0006,2026-006
+billing,client_name,client_alias,"HADDAD, AMARA",Amara Haddad
+billing,amount,amount_format,"$9,142.15",9142.15
+billing,issued_date,date_format,"Oct 13, 2026",2026-10-13
+billing,client_name,client_alias,"HADDAD, AMARA",Amara Haddad
+billing,matter_no,matter_number_format,M-2026-0008,2026-008
+billing,amount,amount_format,"USD 1,192",1192.00
+billing,issued_date,date_format,"Oct 2, 2026",2026-10-02
+billing,client_name,client_alias,"ALVAREZ, JOSE",Jose Alvarez
+billing,amount,amount_format,"$4,474.48",4474.48
+billing,matter_no,matter_number_format,M-2026-0010,2026-010
+billing,amount,amount_format,"USD 11,061",11061.00
+billing,issued_date,date_format,"Nov 15, 2026",2026-11-15
+billing,matter_no,matter_number_format,M-2026-0010,2026-010
+billing,amount,amount_format,"$10,050.27",10050.27
+billing,issued_date,date_format,11/5/2026,2026-11-05
+billing,client_name,client_alias,S. Lindqvist,Sarah Lindqvist
+billing,amount,amount_format,"USD 1,987",1987.00
+billing,amount,amount_format,"$7,666.01",7666.01
+billing,issued_date,date_format,7/23/2026,2026-07-23
+billing,matter_no,matter_number_format,2026/13,2026-013
+billing,client_name,client_alias,Northwind Logistics,Northwind Logistics Inc
+billing,issued_date,date_format,"Mar 22, 2026",2026-03-22
+billing,matter_no,matter_number_format,2026/14,2026-014
+billing,client_name,client_alias,M. Chen,Maria Chen
+billing,issued_date,date_format,"Jun 1, 2026",2026-06-01
+billing,client_name,client_alias,"CHEN, MARIA",Maria Chen
+billing,amount,amount_format,"$10,966.91",10966.91
+billing,matter_no,matter_number_format,2026/15,2026-015
+billing,amount,amount_format,"USD 2,814",2814.00
+billing,issued_date,date_format,6/14/2026,2026-06-14
+billing,matter_no,matter_number_format,2026/15,2026-015
+billing,client_name,client_alias,D. Park,David Park
+billing,amount,amount_format,"$2,200.66",2200.66
+billing,issued_date,date_format,3/24/2026,2026-03-24
+billing,amount,amount_format,"USD 6,331",6331.00
+billing,issued_date,date_format,1/17/2026,2026-01-17
+billing,client_name,client_alias,"LINDQVIST, SARAH",Sarah Lindqvist
+billing,matter_no,matter_number_format,2026/17,2026-017
+billing,amount,amount_format,"$4,980.24",4980.24
+billing,client_name,client_alias,A. Haddad,Amara Haddad
+billing,issued_date,date_format,"Jul 14, 2026",2026-07-14
+billing,matter_no,matter_number_format,M-2026-0018,2026-018
+billing,amount,amount_format,"$11,712.51",11712.51
+billing,matter_no,matter_number_format,M-2026-0019,2026-019
+billing,amount,amount_format,"USD 10,905",10905.00
+billing,issued_date,date_format,5/24/2026,2026-05-24
+billing,matter_no,matter_number_format,2026/21,2026-021
+billing,amount,amount_format,"USD 6,487",6487.00
+billing,issued_date,date_format,"Mar 15, 2026",2026-03-15
+billing,matter_no,matter_number_format,M-2026-0021,2026-021
+billing,client_name,client_alias,"HADDAD, AMARA",Amara Haddad
+billing,matter_no,matter_number_format,2026/23,2026-023
+billing,client_name,client_alias,"HADDAD, AMARA",Amara Haddad
+billing,amount,amount_format,"$7,432.62",7432.62
+billing,issued_date,date_format,"May 19, 2026",2026-05-19
+billing,matter_no,matter_number_format,2026/23,2026-023
+billing,amount,amount_format,"USD 10,807",10807.00
+billing,matter_no,matter_number_format,M-2026-0024,2026-024
+billing,client_name,client_alias,"LINDQVIST, SARAH",Sarah Lindqvist
+billing,amount,amount_format,"USD 1,274",1274.00

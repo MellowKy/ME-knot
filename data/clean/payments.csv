@@ -1,0 +1,11 @@
+payment_id,invoice_no,client,amount,method,received_date,source
+PAY-5001,INV-1005,Northwind Logistics Inc,8103.00,Check,2026-01-12,payments
+PAY-5002,INV-1006,Northwind Logistics Inc,687.00,Card,2026-04-19,payments
+PAY-5003,INV-1008,Greenfield Properties LLC,3303.00,Check,2026-04-05,payments
+PAY-5004,INV-1015,Jose Alvarez,4474.48,Wire,2026-11-20,payments
+PAY-5005,INV-1018,Sarah Lindqvist,1986.66,ACH,2026-11-05,payments
+PAY-5006,INV-1029,Amara Haddad,11712.51,Wire,2026-10-20,payments
+PAY-5007,INV-1030,Amara Haddad,10905.17,Check,2026-01-26,payments
+PAY-5008,INV-1033,Amara Haddad,12371.82,Wire,2026-10-22,payments
+PAY-5009,INV-1034,Amara Haddad,7432.62,Check,2026-08-20,payments
+PAY-5010,INV-1036,Sarah Lindqvist,1274.00,Wire,2026-05-08,payments
