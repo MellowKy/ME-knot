@@ -30,16 +30,28 @@ flowchart LR
     I --> J[Human-check gate]
 ```
 
-Phase 1 (this commit): repository layout and the deterministic synthetic
-generator seeding messy records across the four source systems. Later
-phases land the lake, clean rules, source-of-truth resolution, ontology,
-agent views, and the human gate.
+Phase 1: repository layout and the deterministic synthetic generator
+seeding messy records across the four source systems.
+
+Phase 2: the lake, clean rules, and source-of-truth resolution. Raw
+records land untouched in `data/lake/` with a manifest (rows, SHA-256).
+Named rules in `src/me_knot/rules.py` normalize client spellings, matter
+numbers, dates, amounts, and statuses — every fix logged in
+`data/clean/fix_log.csv` with the rule that made it. Conflicts resolve by
+the source-of-truth table in `rules/source_of_truth.json` (clients and
+matters from practice management, invoices from billing, payments from
+the payments export, deadlines from the tracker until verified) and are
+logged in `data/clean/conflict_log.csv` with winner and loser. A payment
+against a non-Paid invoice corrects the invoice status. DuckDB loads the
+cleaned tables as the query layer. Later phases add the ontology, agent
+views, and the human gate.
 
 ## Run it
 
 ```bash
 uv sync
 uv run python -m me_knot.generate_data
+uv run python -m me_knot.pipeline
 uv run pytest
 ```
 
