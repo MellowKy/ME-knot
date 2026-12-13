@@ -54,13 +54,17 @@ disagree — every row carrying its source evidence. Anything that would
 send, charge, or change a record lands in `held_actions.csv` as HELD,
 awaiting a person. Nothing executes.
 
+Phase 4: one command runs the whole flow and generates
+`docs/before-after.md` from the fix and conflict logs — messy value,
+cleaned value, rule that fixed it. The table is output of a real run,
+never hand-typed. Fresh-clone verification is captured in
+`docs/verify-log.md`.
+
 ## Run it
 
 ```bash
 uv sync
-uv run python -m me_knot.generate_data
-uv run python -m me_knot.pipeline
-uv run python -m me_knot.agent_views
+uv run python -m me_knot.run_pipeline
 uv run pytest
 ```
 
