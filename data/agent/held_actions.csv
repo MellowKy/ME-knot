@@ -1,0 +1,25 @@
+action,reason,evidence,status
+Draft invoice for matter 2026-007 (Robert Okafor),Open matter with work and no invoice,practice_management:2026-007 has no billing invoice,HELD - awaiting human approval
+Draft invoice for matter 2026-011 (David Park),Open matter with work and no invoice,practice_management:2026-011 has no billing invoice,HELD - awaiting human approval
+Send payment reminder for INV-1007 (Northwind Logistics Inc),"Invoice status Sent, amount 3482.23",billing:INV-1007,HELD - awaiting human approval
+Send payment reminder for INV-1009 (Greenfield Properties LLC),"Invoice status Sent, amount 9341.32",billing:INV-1009,HELD - awaiting human approval
+Send payment reminder for INV-1010 (Greenfield Properties LLC),"Invoice status Overdue, amount 9628.09",billing:INV-1010,HELD - awaiting human approval
+Send payment reminder for INV-1011 (Amara Haddad),"Invoice status Sent, amount 1906.81",billing:INV-1011,HELD - awaiting human approval
+Send payment reminder for INV-1013 (Amara Haddad),"Invoice status Sent, amount 3685.84",billing:INV-1013,HELD - awaiting human approval
+Send payment reminder for INV-1014 (Robert Okafor),"Invoice status Overdue, amount 1192.00",billing:INV-1014,HELD - awaiting human approval
+Send payment reminder for INV-1016 (Maria Chen),"Invoice status Sent, amount 11061.00",billing:INV-1016,HELD - awaiting human approval
+Send payment reminder for INV-1020 (Northwind Logistics Inc),"Invoice status Sent, amount 2883.71",billing:INV-1020,HELD - awaiting human approval
+Send payment reminder for INV-1021 (Maria Chen),"Invoice status Sent, amount 8986.92",billing:INV-1021,HELD - awaiting human approval
+Send payment reminder for INV-1022 (Maria Chen),"Invoice status Sent, amount 10966.91",billing:INV-1022,HELD - awaiting human approval
+Send payment reminder for INV-1025 (David Park),"Invoice status Overdue, amount 6331.00",billing:INV-1025,HELD - awaiting human approval
+Send payment reminder for INV-1026 (Sarah Lindqvist),"Invoice status Sent, amount 4713.16",billing:INV-1026,HELD - awaiting human approval
+Send payment reminder for INV-1027 (Amara Haddad),"Invoice status Sent, amount 4980.24",billing:INV-1027,HELD - awaiting human approval
+Send payment reminder for INV-1028 (Amara Haddad),"Invoice status Overdue, amount 11010.53",billing:INV-1028,HELD - awaiting human approval
+Send payment reminder for INV-1035 (Amara Haddad),"Invoice status Overdue, amount 10807.00",billing:INV-1035,HELD - awaiting human approval
+Confirm missing deadline for matter 2026-007 (Robert Okafor),Deadline tracker has no date; unknown is never assumed,deadline_tracker:2026-007,HELD - awaiting human approval
+Confirm missing deadline for matter 2026-010 (Maria Chen),Deadline tracker has no date; unknown is never assumed,deadline_tracker:2026-010,HELD - awaiting human approval
+Confirm missing deadline for matter 2026-013 (Northwind Logistics Inc),Deadline tracker has no date; unknown is never assumed,deadline_tracker:2026-013,HELD - awaiting human approval
+Confirm missing deadline for matter 2026-016 (Sarah Lindqvist),Deadline tracker has no date; unknown is never assumed,deadline_tracker:2026-016,HELD - awaiting human approval
+Confirm missing deadline for matter 2026-018 (Amara Haddad),Deadline tracker has no date; unknown is never assumed,deadline_tracker:2026-018,HELD - awaiting human approval
+Confirm missing deadline for matter 2026-020 (Jose Alvarez),Deadline tracker has no date; unknown is never assumed,deadline_tracker:2026-020,HELD - awaiting human approval
+Confirm missing deadline for matter 2026-024 (Sarah Lindqvist),Deadline tracker has no date; unknown is never assumed,deadline_tracker:2026-024,HELD - awaiting human approval

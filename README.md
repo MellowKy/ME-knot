@@ -43,8 +43,16 @@ matters from practice management, invoices from billing, payments from
 the payments export, deadlines from the tracker until verified) and are
 logged in `data/clean/conflict_log.csv` with winner and loser. A payment
 against a non-Paid invoice corrects the invoice status. DuckDB loads the
-cleaned tables as the query layer. Later phases add the ontology, agent
-views, and the human gate.
+cleaned tables as the query layer.
+
+Phase 3: the ontology, agent-readable views, and the human-check gate.
+`ontology/ontology.json` defines Client, Matter, Deadline, Invoice, and
+Payment in plain language with their relationships and sources of truth.
+The agent views in `data/agent/` answer three reconciliation questions —
+work done but not invoiced, paid but not recorded, and where systems
+disagree — every row carrying its source evidence. Anything that would
+send, charge, or change a record lands in `held_actions.csv` as HELD,
+awaiting a person. Nothing executes.
 
 ## Run it
 
@@ -52,6 +60,7 @@ views, and the human gate.
 uv sync
 uv run python -m me_knot.generate_data
 uv run python -m me_knot.pipeline
+uv run python -m me_knot.agent_views
 uv run pytest
 ```
 

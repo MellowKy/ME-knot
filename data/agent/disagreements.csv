@@ -1,0 +1,14 @@
+job,key,resolution,evidence
+matter_status,2026-005,practice_management=Open won over deadline_tracker=Closed,conflict_log:source_of_truth
+matter_status,2026-006,practice_management=Open won over deadline_tracker=Closed,conflict_log:source_of_truth
+matter_status,2026-008,practice_management=On Hold won over deadline_tracker=Closed,conflict_log:source_of_truth
+matter_status,2026-009,practice_management=On Hold won over deadline_tracker=Open,conflict_log:source_of_truth
+matter_status,2026-012,practice_management=On Hold won over deadline_tracker=Closed,conflict_log:source_of_truth
+matter_status,2026-016,practice_management=Closed won over deadline_tracker=Open,conflict_log:source_of_truth
+matter_status,2026-020,practice_management=On Hold won over deadline_tracker=Closed,conflict_log:source_of_truth
+matter_status,2026-022,practice_management=Closed won over deadline_tracker=On Hold,conflict_log:source_of_truth
+matter_status,2026-024,practice_management=On Hold won over deadline_tracker=Open,conflict_log:source_of_truth
+invoice_status,INV-1005,payments=Paid won over billing=Sent,conflict_log:source_of_truth
+invoice_status,INV-1015,payments=Paid won over billing=Sent,conflict_log:source_of_truth
+invoice_status,INV-1034,payments=Paid won over billing=Sent,conflict_log:source_of_truth
+invoice_status,INV-1036,payments=Paid won over billing=Sent,conflict_log:source_of_truth
