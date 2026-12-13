@@ -1,0 +1,5 @@
+invoice_no,client,amount,evidence
+INV-1005,Northwind Logistics Inc,8103.00,payments:PAY-5001 settled billing:INV-1005 before billing recorded it
+INV-1015,Jose Alvarez,4474.48,payments:PAY-5004 settled billing:INV-1015 before billing recorded it
+INV-1034,Amara Haddad,7432.62,payments:PAY-5009 settled billing:INV-1034 before billing recorded it
+INV-1036,Sarah Lindqvist,1274.00,payments:PAY-5010 settled billing:INV-1036 before billing recorded it
